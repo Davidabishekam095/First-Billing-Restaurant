@@ -1,13 +1,13 @@
-// Default menu items with open source images from Unsplash, Pexels, and Pixabay
+// Default menu items with open source images from Unsplash, Pexels, and Wikimedia Commons
 const defaultMenuItems = [
     { id: 1, name: "Idly", price: 30, image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Idly_with_Chutney%2C_Tamil_Nadu.jpg/400px-Idly_with_Chutney%2C_Tamil_Nadu.jpg" },
     { id: 2, name: "Pori", price: 25, image: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" },
-    { id: 3, name: "Tea", price: 15, image: "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&h=300&fit=crop&q=80" },
-    { id: 4, name: "Coffee", price: 20, image: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop&q=80" },
+    { id: 3, name: "Tea", price: 15, image: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=300&fit=crop&q=80" },
+    { id: 4, name: "Coffee", price: 20, image: "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400&h=300&fit=crop&q=80" },
     { id: 5, name: "Boost", price: 35, image: "https://images.pexels.com/photos/143133/pexels-photo-143133.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" },
     { id: 6, name: "Horlicks", price: 35, image: "https://images.pexels.com/photos/143133/pexels-photo-143133.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" },
-    { id: 7, name: "Dosa", price: 50, image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop&q=80" },
-    { id: 8, name: "Vada", price: 25, image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop&q=80" },
+    { id: 7, name: "Dosa", price: 50, image: "https://images.unsplash.com/photo-1631452180519-c014fe762bc9?w=400&h=300&fit=crop&q=80" },
+    { id: 8, name: "Vada", price: 25, image: "https://images.unsplash.com/photo-1631452180519-c014fe762bc9?w=400&h=300&fit=crop&q=80" },
     { id: 9, name: "Pazhampori", price: 30, image: "https://images.pexels.com/photos/1300972/pexels-photo-1300972.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" }
 ];
 
